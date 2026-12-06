@@ -33,42 +33,65 @@ Actualmente busco oportunidades de entrada, trainee o junior en desarrollo de so
 
 ## Tecnologías
 
-### Lenguajes
+## Stack técnico
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=python,javascript,typescript,java,c,cpp&perline=6" alt="Python, JavaScript, TypeScript, Java, C y C++">
-</div>
-
-### Web, frontend y backend
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,sass,react,vue,nodejs,express,django,fastapi,spring&perline=10" alt="HTML, CSS, Sass, React, Vue, Node.js, Express, Django, FastAPI y Spring">
-</div>
-
-### Bases de datos y herramientas
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,git,github,linux,docker,selenium&perline=8" alt="MongoDB, MySQL, PostgreSQL, Git, GitHub, Linux, Docker y Selenium">
-</div>
-
-### Electrónica, IoT y automatización
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=arduino,raspberrypi,matlab&perline=3" alt="Arduino, Raspberry Pi y MATLAB">
-</div>
-
-<div align="center">
-  <img src="https://cdn.simpleicons.org/espressif/56CFE1" width="42" height="42" alt="Espressif ESP32">
-  <img src="https://cdn.simpleicons.org/kicad/56CFE1" width="42" height="42" alt="KiCad">
-  <img src="https://cdn.simpleicons.org/mqtt/56CFE1" width="42" height="42" alt="MQTT">
-  <img src="https://cdn.simpleicons.org/socketdotio/56CFE1" width="42" height="42" alt="Socket.IO">
-</div>
-
-## Mapa técnico
-
-<div align="center">
-  <img src="./assets/technical-stack.svg" alt="Mapa técnico de software, datos, IoT, sistemas embebidos, telecomunicaciones, señales, control y visión">
-</div>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Software y datos</h3>
+      <img src="./assets/icons/python.svg" width="38" height="38" alt="Python">
+      <img src="./assets/icons/javascript.svg" width="38" height="38" alt="JavaScript">
+      <img src="./assets/icons/typescript.svg" width="38" height="38" alt="TypeScript">
+      <img src="./assets/icons/java.svg" width="38" height="38" alt="Java">
+      <img src="./assets/icons/c.svg" width="38" height="38" alt="C">
+      <img src="./assets/icons/cpp.svg" width="38" height="38" alt="C++">
+      <br>
+      <img src="./assets/icons/mongodb.svg" width="38" height="38" alt="MongoDB">
+      <img src="./assets/icons/mysql.svg" width="38" height="38" alt="MySQL">
+      <img src="./assets/icons/postgresql.svg" width="38" height="38" alt="PostgreSQL">
+      <img src="./assets/icons/git.svg" width="38" height="38" alt="Git">
+      <img src="./assets/icons/github.svg" width="38" height="38" alt="GitHub">
+      <img src="./assets/icons/linux.svg" width="38" height="38" alt="Linux">
+      <img src="./assets/icons/docker.svg" width="38" height="38" alt="Docker">
+    </td>
+    <td width="50%" valign="top">
+      <h3>Web y backend</h3>
+      <img src="./assets/icons/react.svg" width="38" height="38" alt="React">
+      <img src="./assets/icons/vue.svg" width="38" height="38" alt="Vue">
+      <img src="./assets/icons/nodejs.svg" width="38" height="38" alt="Node.js">
+      <img src="./assets/icons/django.svg" width="38" height="38" alt="Django">
+      <img src="./assets/icons/flask.svg" width="38" height="38" alt="Flask">
+      <img src="./assets/icons/fastapi.svg" width="38" height="38" alt="FastAPI">
+      <br>
+      <img src="./assets/icons/opencv.svg" width="38" height="38" alt="OpenCV">
+      <img src="./assets/icons/tensorflow.svg" width="38" height="38" alt="TensorFlow">
+      <img src="./assets/icons/numpy.svg" width="38" height="38" alt="NumPy">
+      <span>REST · JSON · JWT · WebSockets</span>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Embedded e IoT</h3>
+      <img src="./assets/icons/espressif.svg" width="38" height="38" alt="ESP32">
+      <img src="./assets/icons/arduino.svg" width="38" height="38" alt="Arduino">
+      <img src="./assets/icons/raspberrypi.svg" width="38" height="38" alt="Raspberry Pi">
+      <img src="./assets/icons/matlab.svg" width="38" height="38" alt="MATLAB">
+      <img src="./assets/icons/kicad.svg" width="38" height="38" alt="KiCad">
+      <img src="./assets/icons/mqtt.svg" width="38" height="38" alt="MQTT">
+      <br>
+      <span>ESP32-S3 · PIC18F · MicroPython · MQTT · UART · SPI · PWM · PID</span>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Telecom y control</h3>
+      <img src="./assets/icons/verilog.svg" width="38" height="38" alt="Verilog">
+      <img src="./assets/icons/opencv.svg" width="38" height="38" alt="OpenCV">
+      <img src="./assets/icons/tensorflow.svg" width="38" height="38" alt="TensorFlow">
+      <img src="./assets/icons/socketio.svg" width="38" height="38" alt="Socket.IO">
+      <br>
+      <span>GNU Radio · SDR · antenas · HFSS · S-parameters · PLC · instrumentación</span>
+    </td>
+  </tr>
+</table>
 
 ## Formación
 
@@ -76,3 +99,16 @@ Actualmente busco oportunidades de entrada, trainee o junior en desarrollo de so
 - **Tecnólogo en Soporte de Telecomunicaciones** — Universidad ECCI, 2026.
 - **Tecnólogo en Diseño e Integración de Automatismos Mecatrónicos** — SENA, 2022.
 - Diplomados en programación y desarrollo de aplicaciones web — Universidad Nacional de Colombia.
+
+## Contacto
+
+Si quieres hablar sobre desarrollo de software, backend, IoT, sistemas embebidos o automatización, puedes contactarme:
+
+<p>
+  <strong>LinkedIn:</strong><br>
+  <a href="https://www.linkedin.com/in/juandavidmedellincalderon/">linkedin.com/in/juandavidmedellincalderon</a>
+</p>
+<p>
+  <strong>Email:</strong><br>
+  <a href="mailto:medellincalderonjuandavid@gmail.com">medellincalderonjuandavid@gmail.com</a>
+</p>
