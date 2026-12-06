@@ -58,32 +58,16 @@ Actualmente busco oportunidades de entrada, trainee o junior en desarrollo de so
 </div>
 
 <div align="center">
-  <img src="https://img.shields.io/badge/ESP32-000000?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP32">
-  <img src="https://img.shields.io/badge/PIC18F-00599C?style=for-the-badge&logo=microchip&logoColor=white" alt="PIC18F">
-  <img src="https://img.shields.io/badge/KiCad-314CB0?style=for-the-badge&logo=kicad&logoColor=white" alt="KiCad">
-  <img src="https://img.shields.io/badge/GNU%20Radio-FF6600?style=for-the-badge&logo=gnuradio&logoColor=white" alt="GNU Radio">
+  <img src="https://cdn.simpleicons.org/espressif/56CFE1" width="42" height="42" alt="Espressif ESP32">
+  <img src="https://cdn.simpleicons.org/kicad/56CFE1" width="42" height="42" alt="KiCad">
+  <img src="https://cdn.simpleicons.org/mqtt/56CFE1" width="42" height="42" alt="MQTT">
+  <img src="https://cdn.simpleicons.org/socketdotio/56CFE1" width="42" height="42" alt="Socket.IO">
 </div>
 
-<div align="center">
-  <img src="https://img.shields.io/badge/PLC-6930C3?style=for-the-badge&logoColor=white" alt="PLC">
-  <img src="https://img.shields.io/badge/MQTT-660066?style=for-the-badge&logo=mqtt&logoColor=white" alt="MQTT">
-  <img src="https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge&logo=socketdotio&logoColor=white" alt="Socket.IO">
-  <img src="https://img.shields.io/badge/REST%20API-5E60CE?style=for-the-badge&logoColor=white" alt="REST API">
-  <img src="https://img.shields.io/badge/WebSockets-56CFE1?style=for-the-badge&logoColor=0B0714" alt="WebSockets">
-</div>
+## Mapa técnico
 
 <div align="center">
-  <img src="https://img.shields.io/badge/Modbus-7400B8?style=for-the-badge&logoColor=white" alt="Modbus">
-  <img src="https://img.shields.io/badge/CAN-6930C3?style=for-the-badge&logoColor=white" alt="CAN">
-  <img src="https://img.shields.io/badge/I2C-5E60CE?style=for-the-badge&logoColor=white" alt="I2C">
-  <img src="https://img.shields.io/badge/SPI-56CFE1?style=for-the-badge&logoColor=0B0714" alt="SPI">
-  <img src="https://img.shields.io/badge/UART-80FFDB?style=for-the-badge&logoColor=0B0714" alt="UART">
-</div>
-
-## Cómo conecto mis áreas
-
-<div align="center">
-  <img src="./assets/profile-focus.svg" alt="Software, datos, IoT, sistemas embebidos, electrónica y automatización">
+  <img src="./assets/technical-stack.svg" alt="Mapa técnico de software, datos, IoT, sistemas embebidos, telecomunicaciones, señales, control y visión">
 </div>
 
 ## Formación
