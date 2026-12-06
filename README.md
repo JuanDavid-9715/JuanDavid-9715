@@ -1,142 +1,97 @@
-<h1 align="center">Hi 👋, I'm Juan David Medellin Calderon</h1>
+<div align="center">
+  <img src="./assets/github-banner.svg" alt="Juan David Medellín Calderón — Software, IoT, Embedded" width="100%">
+</div>
 
-<img src="https://github.com/JuanDavid-9715/JuanDavid-9715/blob/main/BannerGitHub.png" alt="BannerGitHub"/>
+<div align="center">
+  <a href="https://www.linkedin.com/in/juandavidmedellincalderon/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
+  <a href="mailto:medellincalderonjuandavid@gmail.com">
+    <img src="https://img.shields.io/badge/Email-6930C3?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
+  </a>
+  <a href="https://github.com/JuanDavid-9715">
+    <img src="https://img.shields.io/badge/GitHub-171321?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+  </a>
+</div>
 
-<p align="right">
-    <a href="https://twitter.com/Juan_D19_" target="_blank">
-        <img src="https://img.shields.io/twitter/url?label=%40Juan_D19_&style=social&url=https%3A%2F%2Ftwitter.com%2FJuan_D19_" alt="img.shields.io/twitter"/>
-    </a>
-    <a href="https://www.linkedin.com/in/juandavidmedellincalderon/" target="_blank">
-        <img src="https://img.shields.io/twitter/url?label=juandavidmedellincalderon&logo=linkedin&style=social&url=https%3A%2F%2Fwww.linkedin.com%2Fin%2Fjuandavidmedellincalderon%2F" alt="img.shields.io/linkedin">
-    </a>
-    <a href="https://github.com/JuanDavid-9715" target="_blank">
-        <img src="https://img.shields.io/twitter/url?label=JuanDavid-9715&logo=github&style=social&url=https%3A%2F%2Fwww.linkedin.com%2Fin%2Fjuandavidmedellincalderon%2F" alt="img.shields.io/github">
-    </a>
-</p>
+## Sobre mí
 
-<table align="center">
-    <tr>
-        <caption><h2 align="left">Skills</h2></caption>
-    </tr>
-    <tr>
-        <th><h3 align="left">Programming Languages</h3></th>
-        <th><h3 align="left">Frontend Development</h3></th>
-        <th><h3 align="left">Backend Development</h3></th>
-        <th><h3 align="left">Database</h3></th>
-    </tr>
-    <tr>
-        <td>
-            <p align="left">
-                <a href="https://www.python.org" target="_blank" rel="noreferrer">
-                    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/>
-                </a>
-                <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer">
-                    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/>
-                </a>
-                <a href="https://www.java.com" target="_blank" rel="noreferrer">
-                    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/>
-                </a>
-                <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer">
-                    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/>
-                </a>
-            </p>
-        </td>
-        <td>
-            <p align="left">
-                <a href="https://reactjs.org/" target="_blank" rel="noreferrer">
-                    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/>
-                </a>
-                <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer">
-                    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/>
-                </a>
-                <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer">
-                    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/>
-                </a>
-                <a href="https://sass-lang.com" target="_blank" rel="noreferrer">
-                    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/>
-                </a>
-            </p>
-        </td>
-        <td>
-            <p align="left">
-                <a href="https://nodejs.org" target="_blank" rel="noreferrer">
-                    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/>
-                </a>
-                <a href="https://expressjs.com" target="_blank" rel="noreferrer">
-                    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/>
-                </a>
-            </p>
-        </td>
-        <td>
-            <p align="left">
-                <a href="https://www.mysql.com/" target="_blank" rel="noreferrer">
-                    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/>
-                </a>
-		<a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> 
-		    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> 
-		</a>
-                <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer">
-                    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/>
-                </a>
-            </p>
-        </td>
-    </tr>
-    <tr>
-        <td></td>
-    </tr>
-    <tr>
-        <th><h3 align="left">Framework</h3></th>
-        <th><h3 align="left">Testing</h3></th>
-        <th><h3 align="left">Software</h3></th>
-        <th><h3 align="left">Other</h3></th>
-    </tr>
-    <tr>
-        <td>
-            <p align="left">
-                <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer">
-                    <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/>
-                </a>
-                <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer">
-                    <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="40" height="40"/>
-                </a>
-            </p>
-        </td>
-        <td>
-            <p align="left">
-                <a href="https://mochajs.org" target="_blank" rel="noreferrer">
-                    <img src="https://www.vectorlogo.zone/logos/mochajs/mochajs-icon.svg" alt="mocha" width="40" height="40"/>
-                </a>
-            </p>
-        </td>
-        <td>
-            <p align="left">
-		<a href="https://www.figma.com/" target="_blank" rel="noreferrer"> 
-		    <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> 
-		</a> 
-                <a href="https://postman.com" target="_blank" rel="noreferrer">
-                    <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/>
-                </a>
-                <a href="https://www.mathworks.com/" target="_blank" rel="noreferrer">
-                    <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/>
-                </a>
-            </p>
-        </td>
-        <td>
-            <p align="left">
-		<a href="https://www.linux.org/" target="_blank" rel="noreferrer"> 
-		    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> 
-		</a> 
-                <a href="https://git-scm.com/" target="_blank" rel="noreferrer">
-                    <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/>
-                </a>
-                <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> 
-                    <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> 
-                </a>
-            </p>
-        </td>
-    </tr>
+Soy estudiante de último semestre de **Ingeniería Electrónica** en la Universidad ECCI, con formación como **Tecnólogo en Soporte de Telecomunicaciones** y **Tecnólogo en Diseño e Integración de Automatismos Mecatrónicos**.
+
+Estoy construyendo mi carrera en desarrollo de software, especialmente en backend y aplicaciones web, con una base complementaria en electrónica, telecomunicaciones, sistemas embebidos, IoT y automatización.
+
+- Actualmente enfocado en desarrollo de software y backend.
+- También interesado en IoT, sistemas embebidos y automatización.
+- Ubicación: Bogotá, Colombia.
+- Inglés: A1.
+
+## Tecnologías
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=python,javascript,nodejs,java,cpp,react,django,express,mongodb,mysql,postgres,git,linux,docker,arduino&perline=8" alt="Tecnologías: Python, JavaScript, Node.js, Java, C++, React, Django, Express, MongoDB, MySQL, PostgreSQL, Git, Linux, Docker y Arduino">
+</div>
+
+### También trabajo con
+
+`FastAPI` · `Vue.js` · `TypeScript` · `Socket.io` · `REST APIs` · `WebSockets` · `ESP32` · `PIC18F` · `Raspberry Pi Pico` · `KiCad` · `GNU Radio` · `PLC`
+
+## Proyectos destacados
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Chat en tiempo real</h3>
+      <p>Aplicación full-stack con comunicación en tiempo real mediante WebSockets.</p>
+      <p><strong>React.js · Node.js · Express · MongoDB · Socket.io</strong></p>
+      <a href="https://github.com/JuanDavid-9715/Chat-en-tiempo-real">Ver repositorio →</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Pokedex</h3>
+      <p>Interfaz web responsive que consume datos de la API pública PokéAPI.</p>
+      <p><strong>JavaScript · SCSS · REST API</strong></p>
+      <a href="https://github.com/JuanDavid-9715/Pokedex">Ver repositorio →</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>CRUD Ferretería</h3>
+      <p>Aplicación de escritorio para gestionar productos e inventario mediante operaciones CRUD.</p>
+      <p><strong>Java · Swing · NetBeans · Base de datos</strong></p>
+      <a href="https://github.com/JuanDavid-9715/CRUD_Ferreteria">Ver repositorio →</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Perfil híbrido</h3>
+      <p>Software y electrónica conectados por una misma forma de pensar: construir, probar y documentar sistemas.</p>
+      <p><strong>Software · IoT · Embedded · Electronics</strong></p>
+      <a href="https://www.linkedin.com/in/juandavidmedellincalderon/">Conocer mi trayectoria →</a>
+    </td>
+  </tr>
 </table>
 
+## Formación
+
+- **Ingeniería Electrónica** — Universidad ECCI, en curso; graduación prevista para mayo de 2027.
+- **Tecnólogo en Soporte de Telecomunicaciones** — Universidad ECCI, 2026.
+- **Tecnólogo en Diseño e Integración de Automatismos Mecatrónicos** — SENA, 2022.
+- Diplomados en programación y desarrollo de aplicaciones web — Universidad Nacional de Colombia.
+
+## Actividad en GitHub
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com/?user=JuanDavid-9715&background=0B0714&stroke=6930C3&ring=56CFE1&fire=80FFDB&currStreakLabel=80FFDB&sideNums=56CFE1&sideLabels=B8B8D1&dates=B8B8D1&hide_border=true" alt="Racha de contribuciones de GitHub">
+</div>
+
 <p align="center">
-	<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=JuanDavid-9715&langs_count=10&theme=tokyonight&layout=compact" alt="AnhellO :: Top Langs"  width="50%" />
+  <em>Actividad pública y verificable en GitHub; la constancia importa más que los números sueltos.</em>
 </p>
+
+## Contacto
+
+Si quieres hablar sobre desarrollo de software, backend, IoT, sistemas embebidos o automatización:
+
+- LinkedIn: [juandavidmedellincalderon](https://www.linkedin.com/in/juandavidmedellincalderon/)
+- Email: [medellincalderonjuandavid@gmail.com](mailto:medellincalderonjuandavid@gmail.com)
+
+<div align="center">
+  <sub>Construyendo software con una base en electrónica y sistemas físicos.</sub>
+</div>
