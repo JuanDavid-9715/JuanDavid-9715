@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="Juan David Medellín Calderón — Software, IoT, Embedded Systems, Electronics">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B0714"/>
+      <stop offset="55%" stop-color="#120A22"/>
+      <stop offset="100%" stop-color="#0B0714"/>
+    </linearGradient>
+
+    <linearGradient id="trace" x1="0" y1="0" x2="1280" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#7400B8"/>
+      <stop offset="40%" stop-color="#5E60CE"/>
+      <stop offset="72%" stop-color="#56CFE1"/>
+      <stop offset="100%" stop-color="#80FFDB"/>
+    </linearGradient>
+
+    <radialGradient id="halo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#6930C3" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#6930C3" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="halo2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#56CFE1" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#56CFE1" stop-opacity="0"/>
+    </radialGradient>
+
+    <filter id="glow" x="-150%" y="-150%" width="400%" height="400%">
+      <feGaussianBlur stdDeviation="5" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="1.6" cy="1.6" r="1.6" fill="#5E60CE" fill-opacity="0.16"/>
+    </pattern>
+  </defs>
+
+  <rect width="1280" height="320" fill="url(#bg)"/>
+  <rect width="1280" height="320" fill="url(#dots)"/>
+  <ellipse cx="230" cy="165" rx="270" ry="175" fill="url(#halo)"/>
+  <ellipse cx="1130" cy="70" rx="250" ry="150" fill="url(#halo2)"/>
+
+  <!-- texto: anclado al 85.5% del ancho (zona segura de LinkedIn y GitHub) -->
+  <g font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" text-anchor="end">
+    <text x="1095" y="138" font-size="15" letter-spacing="3.6" fill="#56CFE1" font-weight="600">JUAN DAVID MEDELLÍN CALDERÓN</text>
+    <text x="1095" y="194" font-size="38" font-weight="700" fill="#EEF2FF">Software · IoT · Embedded</text>
+    <text x="1095" y="236" font-size="20" fill="#B8B8D1">Desarrollador de software con base en electrónica</text>
+    <rect x="975" y="248" width="120" height="3" rx="1.5" fill="url(#trace)"/>
+    <text x="1095" y="286" font-size="21" fill="#C2C2E2" letter-spacing="0.2">Python · JavaScript · Node.js · SQL · ESP32 · PLC</text>
+  </g>
+
+  <rect x="0" y="314" width="1280" height="6" fill="url(#trace)" opacity="0.55"/>
+</svg>
