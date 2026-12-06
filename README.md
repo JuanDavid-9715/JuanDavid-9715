@@ -31,8 +31,6 @@ Actualmente busco oportunidades de entrada, trainee o junior en desarrollo de so
   Python, JavaScript, Node.js, bases de datos, IoT y sistemas embebidos.
 </p>
 
-## Tecnologías
-
 ## Stack técnico
 
 <table>
@@ -66,7 +64,11 @@ Actualmente busco oportunidades de entrada, trainee o junior en desarrollo de so
       <img src="./assets/icons/opencv.svg" width="38" height="38" alt="OpenCV">
       <img src="./assets/icons/tensorflow.svg" width="38" height="38" alt="TensorFlow">
       <img src="./assets/icons/numpy.svg" width="38" height="38" alt="NumPy">
-      <span>REST · JSON · JWT · WebSockets</span>
+      <br>
+      <img src="./assets/icons/rest.svg" width="30" height="30" alt="REST API">
+      <img src="./assets/icons/json.svg" width="30" height="30" alt="JSON">
+      <img src="./assets/icons/jwt.svg" width="30" height="30" alt="JWT">
+      <img src="./assets/icons/websockets.svg" width="30" height="30" alt="WebSockets">
     </td>
   </tr>
   <tr>
@@ -79,7 +81,12 @@ Actualmente busco oportunidades de entrada, trainee o junior en desarrollo de so
       <img src="./assets/icons/kicad.svg" width="38" height="38" alt="KiCad">
       <img src="./assets/icons/mqtt.svg" width="38" height="38" alt="MQTT">
       <br>
-      <span>ESP32-S3 · PIC18F · MicroPython · MQTT · UART · SPI · PWM · PID</span>
+      <img src="./assets/icons/pic18f.svg" width="30" height="30" alt="PIC18F">
+      <img src="./assets/icons/python.svg" width="30" height="30" alt="MicroPython">
+      <img src="./assets/icons/uart.svg" width="30" height="30" alt="UART">
+      <img src="./assets/icons/spi.svg" width="30" height="30" alt="SPI">
+      <img src="./assets/icons/pwm.svg" width="30" height="30" alt="PWM">
+      <img src="./assets/icons/pid.svg" width="30" height="30" alt="PID">
     </td>
     <td width="50%" valign="top">
       <h3>Telecom y control</h3>
@@ -88,7 +95,13 @@ Actualmente busco oportunidades de entrada, trainee o junior en desarrollo de so
       <img src="./assets/icons/tensorflow.svg" width="38" height="38" alt="TensorFlow">
       <img src="./assets/icons/socketio.svg" width="38" height="38" alt="Socket.IO">
       <br>
-      <span>GNU Radio · SDR · antenas · HFSS · S-parameters · PLC · instrumentación</span>
+      <img src="./assets/icons/gnuradio.svg" width="30" height="30" alt="GNU Radio">
+      <img src="./assets/icons/sdr.svg" width="30" height="30" alt="SDR">
+      <img src="./assets/icons/antennas.svg" width="30" height="30" alt="Antennas">
+      <img src="./assets/icons/hfss.svg" width="30" height="30" alt="HFSS">
+      <img src="./assets/icons/sparameters.svg" width="30" height="30" alt="S-parameters">
+      <img src="./assets/icons/plc.svg" width="30" height="30" alt="PLC">
+      <img src="./assets/icons/instrumentation.svg" width="30" height="30" alt="Instrumentation">
     </td>
   </tr>
 </table>
@@ -100,15 +113,3 @@ Actualmente busco oportunidades de entrada, trainee o junior en desarrollo de so
 - **Tecnólogo en Diseño e Integración de Automatismos Mecatrónicos** — SENA, 2022.
 - Diplomados en programación y desarrollo de aplicaciones web — Universidad Nacional de Colombia.
 
-## Contacto
-
-Si quieres hablar sobre desarrollo de software, backend, IoT, sistemas embebidos o automatización, puedes contactarme:
-
-<p>
-  <strong>LinkedIn:</strong><br>
-  <a href="https://www.linkedin.com/in/juandavidmedellincalderon/">linkedin.com/in/juandavidmedellincalderon</a>
-</p>
-<p>
-  <strong>Email:</strong><br>
-  <a href="mailto:medellincalderonjuandavid@gmail.com">medellincalderonjuandavid@gmail.com</a>
-</p>
