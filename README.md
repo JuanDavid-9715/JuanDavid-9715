@@ -37,71 +37,68 @@ Actualmente busco oportunidades de entrada, trainee o junior en desarrollo de so
   <tr>
     <td width="50%" valign="top">
       <h3>Software y datos</h3>
-      <img src="./assets/icons/python.svg" width="38" height="38" alt="Python">
-      <img src="./assets/icons/javascript.svg" width="38" height="38" alt="JavaScript">
-      <img src="./assets/icons/typescript.svg" width="38" height="38" alt="TypeScript">
-      <img src="./assets/icons/java.svg" width="38" height="38" alt="Java">
-      <img src="./assets/icons/c.svg" width="38" height="38" alt="C">
-      <img src="./assets/icons/cpp.svg" width="38" height="38" alt="C++">
+      <img src="https://cdn.simpleicons.org/python" width="38" height="38" alt="Python" title="Python">
+      <img src="https://cdn.simpleicons.org/javascript" width="38" height="38" alt="JavaScript" title="JavaScript">
+      <img src="https://cdn.simpleicons.org/typescript" width="38" height="38" alt="TypeScript" title="TypeScript">
+      <img src="https://cdn.simpleicons.org/openjdk" width="38" height="38" alt="Java" title="Java">
+      <img src="https://cdn.simpleicons.org/c" width="38" height="38" alt="C" title="C">
+      <img src="https://cdn.simpleicons.org/cplusplus" width="38" height="38" alt="C++" title="C++">
       <br>
-      <img src="./assets/icons/mongodb.svg" width="38" height="38" alt="MongoDB">
-      <img src="./assets/icons/mysql.svg" width="38" height="38" alt="MySQL">
-      <img src="./assets/icons/postgresql.svg" width="38" height="38" alt="PostgreSQL">
-      <img src="./assets/icons/git.svg" width="38" height="38" alt="Git">
-      <img src="./assets/icons/github.svg" width="38" height="38" alt="GitHub">
-      <img src="./assets/icons/linux.svg" width="38" height="38" alt="Linux">
-      <img src="./assets/icons/docker.svg" width="38" height="38" alt="Docker">
+      <img src="https://cdn.simpleicons.org/mongodb" width="38" height="38" alt="MongoDB" title="MongoDB">
+      <img src="https://cdn.simpleicons.org/mysql" width="38" height="38" alt="MySQL" title="MySQL">
+      <img src="https://cdn.simpleicons.org/postgresql" width="38" height="38" alt="PostgreSQL" title="PostgreSQL">
+      <img src="https://cdn.simpleicons.org/git" width="38" height="38" alt="Git" title="Git">
+      <img src="https://cdn.simpleicons.org/github" width="38" height="38" alt="GitHub" title="GitHub">
+      <img src="https://cdn.simpleicons.org/linux" width="38" height="38" alt="Linux" title="Linux">
+      <img src="https://cdn.simpleicons.org/docker" width="38" height="38" alt="Docker" title="Docker">
     </td>
     <td width="50%" valign="top">
       <h3>Web y backend</h3>
-      <img src="./assets/icons/react.svg" width="38" height="38" alt="React">
-      <img src="./assets/icons/vue.svg" width="38" height="38" alt="Vue">
-      <img src="./assets/icons/nodejs.svg" width="38" height="38" alt="Node.js">
-      <img src="./assets/icons/django.svg" width="38" height="38" alt="Django">
-      <img src="./assets/icons/flask.svg" width="38" height="38" alt="Flask">
-      <img src="./assets/icons/fastapi.svg" width="38" height="38" alt="FastAPI">
+      <img src="https://cdn.simpleicons.org/react" width="38" height="38" alt="React" title="React">
+      <img src="https://cdn.simpleicons.org/vuedotjs" width="38" height="38" alt="Vue" title="Vue">
+      <img src="https://cdn.simpleicons.org/nodedotjs" width="38" height="38" alt="Node.js" title="Node.js">
+      <img src="https://cdn.simpleicons.org/django" width="38" height="38" alt="Django" title="Django">
+      <img src="https://cdn.simpleicons.org/fastapi" width="38" height="38" alt="FastAPI" title="FastAPI">
+      <img src="https://cdn.simpleicons.org/socketdotio" width="38" height="38" alt="Socket.IO" title="Socket.IO">
       <br>
-      <img src="./assets/icons/opencv.svg" width="38" height="38" alt="OpenCV">
-      <img src="./assets/icons/tensorflow.svg" width="38" height="38" alt="TensorFlow">
-      <img src="./assets/icons/numpy.svg" width="38" height="38" alt="NumPy">
+      <img src="https://cdn.simpleicons.org/opencv" width="38" height="38" alt="OpenCV" title="OpenCV">
+      <img src="https://cdn.simpleicons.org/tensorflow" width="38" height="38" alt="TensorFlow" title="TensorFlow">
+      <img src="https://cdn.simpleicons.org/numpy" width="38" height="38" alt="NumPy" title="NumPy">
       <br>
-      <img src="./assets/icons/rest.svg" width="30" height="30" alt="REST API">
-      <img src="./assets/icons/json.svg" width="30" height="30" alt="JSON">
-      <img src="./assets/icons/jwt.svg" width="30" height="30" alt="JWT">
-      <img src="./assets/icons/websockets.svg" width="30" height="30" alt="WebSockets">
+      <img src="https://img.shields.io/badge/REST_API-5E60CE?style=flat-square" alt="REST API" title="REST API">
+      <img src="https://img.shields.io/badge/JSON-56CFE1?style=flat-square&logoColor=0B0714" alt="JSON" title="JSON">
+      <img src="https://img.shields.io/badge/JWT-6930C3?style=flat-square" alt="JWT" title="JWT">
+      <img src="https://img.shields.io/badge/WebSockets-80FFDB?style=flat-square&logoColor=0B0714" alt="WebSockets" title="WebSockets">
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3>Embedded e IoT</h3>
-      <img src="./assets/icons/espressif.svg" width="38" height="38" alt="ESP32">
-      <img src="./assets/icons/arduino.svg" width="38" height="38" alt="Arduino">
-      <img src="./assets/icons/raspberrypi.svg" width="38" height="38" alt="Raspberry Pi">
-      <img src="./assets/icons/matlab.svg" width="38" height="38" alt="MATLAB">
-      <img src="./assets/icons/kicad.svg" width="38" height="38" alt="KiCad">
-      <img src="./assets/icons/mqtt.svg" width="38" height="38" alt="MQTT">
+      <img src="https://cdn.simpleicons.org/espressif" width="38" height="38" alt="ESP32" title="ESP32">
+      <img src="https://cdn.simpleicons.org/arduino" width="38" height="38" alt="Arduino" title="Arduino">
+      <img src="https://cdn.simpleicons.org/raspberrypi" width="38" height="38" alt="Raspberry Pi" title="Raspberry Pi">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/matlab/matlab-original.svg" width="38" height="38" alt="MATLAB" title="MATLAB">
+      <img src="https://cdn.simpleicons.org/kicad" width="38" height="38" alt="KiCad" title="KiCad">
+      <img src="https://cdn.simpleicons.org/mqtt" width="38" height="38" alt="MQTT" title="MQTT">
+      <img src="https://cdn.simpleicons.org/micropython" width="38" height="38" alt="MicroPython" title="MicroPython">
       <br>
-      <img src="./assets/icons/pic18f.svg" width="30" height="30" alt="PIC18F">
-      <img src="./assets/icons/python.svg" width="30" height="30" alt="MicroPython">
-      <img src="./assets/icons/uart.svg" width="30" height="30" alt="UART">
-      <img src="./assets/icons/spi.svg" width="30" height="30" alt="SPI">
-      <img src="./assets/icons/pwm.svg" width="30" height="30" alt="PWM">
-      <img src="./assets/icons/pid.svg" width="30" height="30" alt="PID">
+      <img src="https://img.shields.io/badge/PIC18F-00599C?style=flat-square" alt="PIC18F" title="PIC18F">
+      <img src="https://img.shields.io/badge/UART-7400B8?style=flat-square" alt="UART" title="UART">
+      <img src="https://img.shields.io/badge/SPI-5E60CE?style=flat-square" alt="SPI" title="SPI">
+      <img src="https://img.shields.io/badge/PWM-56CFE1?style=flat-square&logoColor=0B0714" alt="PWM" title="PWM">
+      <img src="https://img.shields.io/badge/PID-80FFDB?style=flat-square&logoColor=0B0714" alt="PID" title="PID">
     </td>
     <td width="50%" valign="top">
       <h3>Telecom y control</h3>
-      <img src="./assets/icons/verilog.svg" width="38" height="38" alt="Verilog">
-      <img src="./assets/icons/opencv.svg" width="38" height="38" alt="OpenCV">
-      <img src="./assets/icons/tensorflow.svg" width="38" height="38" alt="TensorFlow">
-      <img src="./assets/icons/socketio.svg" width="38" height="38" alt="Socket.IO">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/verilog/verilog-original.svg" width="38" height="38" alt="Verilog" title="Verilog">
+      <img src="https://raw.githubusercontent.com/gnuradio/gr-logo/master/gnuradio_logo_icon.svg" width="38" height="38" alt="GNU Radio" title="GNU Radio">
       <br>
-      <img src="./assets/icons/gnuradio.svg" width="30" height="30" alt="GNU Radio">
-      <img src="./assets/icons/sdr.svg" width="30" height="30" alt="SDR">
-      <img src="./assets/icons/antennas.svg" width="30" height="30" alt="Antennas">
-      <img src="./assets/icons/hfss.svg" width="30" height="30" alt="HFSS">
-      <img src="./assets/icons/sparameters.svg" width="30" height="30" alt="S-parameters">
-      <img src="./assets/icons/plc.svg" width="30" height="30" alt="PLC">
-      <img src="./assets/icons/instrumentation.svg" width="30" height="30" alt="Instrumentation">
+      <img src="https://img.shields.io/badge/SDR-7400B8?style=flat-square" alt="SDR" title="SDR">
+      <img src="https://img.shields.io/badge/Antennas-6930C3?style=flat-square" alt="Antennas" title="Antennas">
+      <img src="https://img.shields.io/badge/HFSS-5E60CE?style=flat-square" alt="HFSS" title="HFSS">
+      <img src="https://img.shields.io/badge/S--parameters-56CFE1?style=flat-square&logoColor=0B0714" alt="S-parameters" title="S-parameters">
+      <img src="https://img.shields.io/badge/PLC-80FFDB?style=flat-square&logoColor=0B0714" alt="PLC" title="PLC">
+      <img src="https://img.shields.io/badge/Instrumentation-56CFE1?style=flat-square&logoColor=0B0714" alt="Instrumentation" title="Instrumentation">
     </td>
   </tr>
 </table>
